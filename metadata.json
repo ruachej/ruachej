@@ -1,0 +1,8 @@
+{
+  "name": "Remix 세상참견",
+  "description": "無用과 有用의 境界를 游泳 — 관심 갖고 알아가는 세상살기. 책과 역사, 문화와 생활, 디지털 기술을 기록하고 나누는 개인 콘텐츠 홈페이지.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
